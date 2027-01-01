@@ -33,7 +33,7 @@ serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 futures-util = "0.3"
 base64 = "0.23"
-xcap = "0.9"
+xcap = "0.10"
 reqwest = { version = "0.13", features = ["json", "stream", "form", "query"] }
 keyring = { version = "4", default-features = false, features = ["v1"] }
 # No "zip": Windows updates are raw signed .exe installers (createUpdaterArtifacts v2),
@@ -45,7 +45,7 @@ tauri-plugin-fs = "2"
 pdf-extract = "0.12"
 
 [target.'cfg(windows)'.dependencies]
-windows = { version = "0.61", features = [
+windows = { version = "0.62", features = [
   "Win32_Foundation",
   "Win32_Graphics_Gdi",
   "Win32_UI_WindowsAndMessaging",
